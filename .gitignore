@@ -13,3 +13,5 @@ fluxclip_output/
 *.mov
 *.mkv
 *.wav
+.studio-data/
+
